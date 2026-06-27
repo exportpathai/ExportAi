@@ -1,0 +1,56 @@
+# ==============================================================================
+# ExportPath AI - Local Installation Requirements & Setup Guide
+# ==============================================================================
+#
+# This is a TypeScript & React full-stack application built using TanStack Start 
+# and Vite. Consequently, dependencies are managed via NPM (package.json) 
+# instead of Python's pip (requirements.txt).
+#
+# Follow the instructions below to set up and run the application locally.
+
+# ------------------------------------------------------------------------------
+# 1. System Requirements (Prerequisites)
+# ------------------------------------------------------------------------------
+# - Node.js: v18.0.0 or higher (LTS recommended)
+#   Download from: https://nodejs.org/
+# - NPM: v9.0.0 or higher (automatically bundled with Node.js)
+# - Firebase Account (Optional): The app runs out-of-the-box using the bundled
+#   pre-configured Firestore instance, but you can plug in your own credentials.
+# - Neo4j / AuraDB (Optional): Used for advanced supply-chain graph queries. 
+#   If not provided, the app gracefully falls back to local in-memory storage.
+
+# ------------------------------------------------------------------------------
+# 2. Local Installation Commands
+# ------------------------------------------------------------------------------
+# To install all project dependencies, run this command in your terminal:
+#
+#   npm install
+#
+
+# ------------------------------------------------------------------------------
+# 3. Environment Setup (.env)
+# ------------------------------------------------------------------------------
+# Create a .env file in the root directory (one is already created for you) 
+# and configure the following variables:
+#
+#   GEMINI_API_KEY="your-google-gemini-api-key"
+#   APP_URL="http://localhost:3000"
+#
+
+# ------------------------------------------------------------------------------
+# 4. Running the Development Server
+# ------------------------------------------------------------------------------
+# Start the local development server with:
+#
+#   npm run dev
+#
+# The application will be accessible at: http://localhost:3000
+
+# ------------------------------------------------------------------------------
+# 5. Production Build
+# ------------------------------------------------------------------------------
+# To build and preview the application in production mode:
+#
+#   npm run build
+#   npm run preview
+#

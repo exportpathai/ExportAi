@@ -1,0 +1,6 @@
+{
+  "name": "FarmFlow",
+  "description": "An advanced farm management platform featuring real-time insights, marketplace, AI assistant, scanner, and roadmap planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
